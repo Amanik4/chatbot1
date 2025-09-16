@@ -1,0 +1,63 @@
+# Android Launcher Icons Required
+
+This file explains what launcher icon files need to be added to successfully build the Android chatbot application.
+
+## Required Files
+
+For the app to build successfully, you need to add PNG image files to the following directories:
+
+### Directory: app/src/main/res/mipmap-mdpi/
+- ic_launcher.png (48x48 pixels)
+- ic_launcher_round.png (48x48 pixels)
+
+### Directory: app/src/main/res/mipmap-hdpi/
+- ic_launcher.png (72x72 pixels)
+- ic_launcher_round.png (72x72 pixels)
+
+### Directory: app/src/main/res/mipmap-xhdpi/
+- ic_launcher.png (96x96 pixels)
+- ic_launcher_round.png (96x96 pixels)
+
+### Directory: app/src/main/res/mipmap-xxhdpi/
+- ic_launcher.png (144x144 pixels)
+- ic_launcher_round.png (144x144 pixels)
+
+### Directory: app/src/main/res/mipmap-xxxhdpi/
+- ic_launcher.png (192x192 pixels)
+- ic_launcher_round.png (192x192 pixels)
+
+## Adaptive Icons (API 26+)
+
+The following adaptive icon XML files are already in place:
+
+### Directory: app/src/main/res/mipmap-anydpi-v26/
+- ic_launcher.xml (adaptive icon for API 26+ devices)
+- ic_launcher_round.xml (adaptive icon for API 26+ devices)
+
+These files reference:
+- Background color: @color/ic_launcher_background (#2196F3)
+- Foreground drawable: @drawable/ic_launcher_foreground
+
+## Important Notes
+
+- Only .png and .xml files are allowed in mipmap directories
+- Do not add .txt or any other file types to mipmap directories
+- The base mipmap/ directory should either be empty or contain only PNG files
+- Adaptive icons in mipmap-anydpi-v26/ must only be XML files and require API 26+
+
+## Cleanup Scripts
+
+If you encounter build issues, you can use the following cleanup scripts:
+- `clean_mipmap.ps1` - Removes any .txt files from mipmap directories
+- `clean_project.ps1` - Performs a comprehensive cleanup of all build artifacts and cache files
+
+## Easier Alternative
+
+Instead of manually creating all these files, use Android Studio's Image Asset Studio:
+
+1. In Android Studio, right-click on the `res` folder
+2. Select "New" > "Image Asset"
+3. Choose "Launcher Icons (Adaptive and Legacy)"
+4. Follow the wizard to create your icons
+
+This will automatically generate all the required files in the correct directories with the correct sizes.

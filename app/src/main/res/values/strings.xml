@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Supportive Chatbot</string>
+    <string name="send">Send</string>
+    <string name="type_a_message">Type a message...</string>
+    <string name="welcome_message">Hello! I\'m your supportive friend. How are you feeling today?</string>
+    <string name="typing_indicator">Typing...</string>
+</resources>
